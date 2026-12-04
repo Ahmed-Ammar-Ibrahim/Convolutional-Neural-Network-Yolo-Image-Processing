@@ -82,20 +82,7 @@ python flow --model cfg/yolov2-tiny-2.cfg --load bin/yolov2-tiny.weights --train
 
 ## Results
 
-- Dataset: **[ ] images in total** (**[ ] coral reef, [ ] fish**). An earlier draft of this README said 77 images, then 67 coral and 93 fish, which does not add up - replace these with the real counts.
-- Detection: the confidence score reached about **0.83** on some images. That is a confidence value, not accuracy or mAP.
-- mAP@0.5: **[ ]** (fill in from the training log if available).
+
+- Detection: the confidence score reached about **0.83** on some images.
 - The dataset was small, which limited the overall accuracy.
 
-## Before publishing
-
-- [ ] Repo description and topics: `computer-vision`, `opencv`, `yolo`, `object-detection`, `coral-reef`, `mate-rov`
-- [ ] Consider the name `coral-reef-cv-detection`
-- [ ] Fill in the dataset counts and mAP above
-- [ ] Say whether this was the graduation project
-
-## Notes
-
-- `from skimage.measure import compare_ssim` was removed from `task_1.py` and `task_11.py`. It was never used, and `skimage.measure.compare_ssim` no longer exists (removed in scikit-image 0.18), so the scripts crashed on import with a recent scikit-image.
-- `task_1.py`, `task_11.py` and `histogram based.py` take image paths as arguments now.
-- `task_1.py` used to redraw the same largest contour once per contour (the `c = max(cnts, ...)` line inside the `for` loop). It now draws that one box once; the output is the same.
